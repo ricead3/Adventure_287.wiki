@@ -35,9 +35,6 @@ We used separate design modules to handle VGA output, movement, room creation, c
 
 
 
-
-| Module | Description |
-| :--- | :--- |
 | VGA Sync | Generates `hsync`, `vsync`, `video_on`, `pixel_x`, and `pixel_y` at 25 MHz. |
 | Room Modules | Maps `pixel_x[9:4]` and `pixel_y[8:4]` onto a 40x30 grid. Outputs wall colors and `wall_hit` for collision detection. |
 | Room Router | Instantiates all 14 room modules and uses a MUX to select the appropriate room and collision information. |
