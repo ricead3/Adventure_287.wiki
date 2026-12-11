@@ -71,11 +71,11 @@ Our project demonstrated how digital logic concepts can be used to create a full
 Throughout the project, we deepened our understanding of ECE 287 concepts such as FSMs, registers, counters, and combinational logic while gaining experience in hardware implementation, debugging, and teamwork. We also completed a technical engineering project that we can showcase on our resumes, GitHub, and LinkedIn.
 
 ## Pictures and Videos
-Adventure on DE1 SoC - Full Playthrough Video
+Adventure on DE1 SoC - Full Playthrough Video \
 [![Adventure on DE1 SoC - Full Playthrough Video](https://i9.ytimg.com/vi_webp/FR0V1ZRAdrM/mq2.webp?sqp=COzs7dgG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGBMgJih_MA8=&rs=AOn4CLDfH9oH9NM8tWO0fTUKefCf5B1urw)](https://www.youtube.com/watch?v=FR0V1ZRAdrM)
-Gate Opening
+Gate Opening \
 [![Gate Opening](https://i9.ytimg.com/vi/_dsa1nWicVA/sd2.jpg?sqp=CPDz7dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRSBWKGUwDw==&rs=AOn4CLAq51s3i6Iaam9A7o6qvahFJDq7HQ)](https://youtube.com/shorts/_dsa1nWicVA)
-Sword Pickup and Movement
+Sword Pickup and Movement \
 [![Sword Pickup and Movement](https://i9.ytimg.com/vi/q-lq8QmLdh0/sd2.jpg?sqp=CPDz7dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYSSBYKGUwDw==&rs=AOn4CLDYIZVKZHS7W-CO1-mYkFDUQEYA_A)](https://youtube.com/shorts/q-lq8QmLdh0)
 
 
