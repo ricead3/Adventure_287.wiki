@@ -71,7 +71,9 @@ Our project demonstrated how digital logic concepts can be used to create a full
 Throughout the project, we deepened our understanding of ECE 287 concepts such as FSMs, registers, counters, and combinational logic while gaining experience in hardware implementation, debugging, and teamwork. We also completed a technical engineering project that we can showcase on our resumes, GitHub, and LinkedIn.
 
 ## Pictures and Videos
-![Picture of the Setup](https://postimg.cc/SjVZVq83)
+[Full Playthrough Video](https://youtu.be/FR0V1ZRAdrM)
+
+
 
 ## Citations
 
