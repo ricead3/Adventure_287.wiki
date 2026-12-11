@@ -82,7 +82,9 @@ Sword Pickup and Movement \
 Dragon Kill \
 [![Dragon Kill](https://i9.ytimg.com/vi/2mE7qgHNPEQ/sd2.jpg?sqp=CJz27dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRCBXKGUwDw==&rs=AOn4CLB-rjI5DLYHjduJzL8Rov33SDTELg)](https://youtube.com/shorts/2mE7qgHNPEQ) \
 Dragon Death \
-[![Dragon Death](https://i9.ytimg.com/vi/nZH8_6E0_z8/sd2.jpg?sqp=CJz27dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYSCBZKGUwDw==&rs=AOn4CLAM3LuRh5ITB3gYAKpN5nrMO-2J_g)](https://youtube.com/shorts/nZH8_6E0_z8) 
+[![Dragon Death](https://i9.ytimg.com/vi/nZH8_6E0_z8/sd2.jpg?sqp=CJz27dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYSCBZKGUwDw==&rs=AOn4CLAM3LuRh5ITB3gYAKpN5nrMO-2J_g)](https://youtube.com/shorts/nZH8_6E0_z8) \
+Chalice Victory \
+[![Chalice Victory](https://i9.ytimg.com/vi/5OzcbeeOxs4/mq2.jpg?sqp=CPDz7dgG-oaymwEmCMACELQB8quKqQMa8AEB-AHUBoAC4AOKAgwIABABGEkgVyhlMA8=&rs=AOn4CLBe1uSOVZb6ztCOJl4TGdsuNAzlWw)](https://youtu.be/5OzcbeeOxs4) 
 
 ## Citations
 
@@ -105,6 +107,7 @@ Pong P. Chu, *FPGA Prototyping by Verilog Examples: Xilinx Spartan-3 Version* (W
     assign video_on = (pixel_x < H_DISPLAY) &&
                       (pixel_y < V_DISPLAY);
 
-**Clock Divider**
+**Clock Divider and USB Blaster JTAG Information**
 
 [DE1-SoC User Manual](https://www.mouser.com/datasheet/2/598/DE1-SoC_User_manual_v06-1214842.pdf)
+[Cyclone V SoC Development Board Reference Manual](https://docs.rs-online.com/2c99/0900766b8148c94d.pdf)
