@@ -72,13 +72,17 @@ Throughout the project, we deepened our understanding of ECE 287 concepts such a
 
 ## Pictures and Videos
 Adventure on DE1 SoC - Full Playthrough Video \
-[![Adventure on DE1 SoC - Full Playthrough Video](https://i9.ytimg.com/vi_webp/FR0V1ZRAdrM/mq2.webp?sqp=COzs7dgG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGBMgJih_MA8=&rs=AOn4CLDfH9oH9NM8tWO0fTUKefCf5B1urw)](https://www.youtube.com/watch?v=FR0V1ZRAdrM)
+[![Adventure on DE1 SoC - Full Playthrough Video](https://i9.ytimg.com/vi_webp/FR0V1ZRAdrM/mq2.webp?sqp=COzs7dgG-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGBMgJih_MA8=&rs=AOn4CLDfH9oH9NM8tWO0fTUKefCf5B1urw)](https://www.youtube.com/watch?v=FR0V1ZRAdrM) \
+Key Pickup \
+[![Dragon Death](https://i9.ytimg.com/vi/Gfu9EUbH9q4/sd2.jpg?sqp=CPDz7dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRiBTKGUwDw==&rs=AOn4CLDUO4JVKhDb505WKeUrUKCRoq-S4A)](https://youtube.com/shorts/Gfu9EUbH9q4) \
 Gate Opening \
-[![Gate Opening](https://i9.ytimg.com/vi/_dsa1nWicVA/sd2.jpg?sqp=CPDz7dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRSBWKGUwDw==&rs=AOn4CLAq51s3i6Iaam9A7o6qvahFJDq7HQ)](https://youtube.com/shorts/_dsa1nWicVA)
+[![Gate Opening](https://i9.ytimg.com/vi/_dsa1nWicVA/sd2.jpg?sqp=CPDz7dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRSBWKGUwDw==&rs=AOn4CLAq51s3i6Iaam9A7o6qvahFJDq7HQ)](https://youtube.com/shorts/_dsa1nWicVA) \
 Sword Pickup and Movement \
-[![Sword Pickup and Movement](https://i9.ytimg.com/vi/q-lq8QmLdh0/sd2.jpg?sqp=CPDz7dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYSSBYKGUwDw==&rs=AOn4CLDYIZVKZHS7W-CO1-mYkFDUQEYA_A)](https://youtube.com/shorts/q-lq8QmLdh0)
-
-
+[![Sword Pickup and Movement](https://i9.ytimg.com/vi/q-lq8QmLdh0/sd2.jpg?sqp=CPDz7dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYSSBYKGUwDw==&rs=AOn4CLDYIZVKZHS7W-CO1-mYkFDUQEYA_A)](https://youtube.com/shorts/q-lq8QmLdh0) \
+Dragon Kill \
+[![Dragon Kill](https://i9.ytimg.com/vi/2mE7qgHNPEQ/sd2.jpg?sqp=CJz27dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRCBXKGUwDw==&rs=AOn4CLB-rjI5DLYHjduJzL8Rov33SDTELg)](https://youtube.com/shorts/2mE7qgHNPEQ) \
+Dragon Death \
+[![Dragon Death](https://i9.ytimg.com/vi/nZH8_6E0_z8/sd2.jpg?sqp=CJz27dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYSCBZKGUwDw==&rs=AOn4CLAM3LuRh5ITB3gYAKpN5nrMO-2J_g)](https://youtube.com/shorts/nZH8_6E0_z8) \
 
 ## Citations
 
