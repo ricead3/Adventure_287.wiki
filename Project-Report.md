@@ -109,5 +109,5 @@ Pong P. Chu, *FPGA Prototyping by Verilog Examples: Xilinx Spartan-3 Version* (W
 
 **Clock Divider and USB Blaster JTAG Information**
 
-[DE1-SoC User Manual](https://www.mouser.com/datasheet/2/598/DE1-SoC_User_manual_v06-1214842.pdf)
+[DE1-SoC User Manual](https://www.mouser.com/datasheet/2/598/DE1-SoC_User_manual_v06-1214842.pdf) \
 [Cyclone V SoC Development Board Reference Manual](https://docs.rs-online.com/2c99/0900766b8148c94d.pdf)
