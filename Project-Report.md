@@ -31,25 +31,24 @@ The player navigates connected rooms, collects items like keys and swords, defea
 
 We used separate design modules to handle VGA output, movement, room creation, collision detection, dragons, and item interactions. We incorporated concepts learned throughout ECE 287, including FSMs, registers, counters, multiplexers, and comparators.
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-8183fdfa-7fff-47e3-e926-6ce1507a7bb4"><h3 dir="ltr" style="line-height:1.38;margin-top:16pt;margin-bottom:4pt;"><span style="font-size:13.999999999999998pt;font-family:Arial,sans-serif;color:#434343;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">Module Breakdown</span></h3><br /><div dir="ltr" style="margin-left:0pt;" align="left">
-Module | Role & Signals
--- | --
-VGA Sync | Generates hsync, vsync, video_on, and raster counters pixel_x and pixel_y at 25 MHz
-Room Modules | Each room is its own module mapping pixel_x [9:4] (40 columns) and pixel_y [8:4] (30 rows) onto a grid to create the room. Each one outputs its room’s wall color so it can be drawn correctly. It also outputs wall_hit used for collision detection.
-Room Router | Instantiates all 14 room modules using their room IDs and uses a MUX to figure out what room needs to be displayed and collision set.
-Collision Check | Instantiates room router using a bounding box (bx, by) to output a ‘blocked’ signal. This is used with the movement since it proposes the movement first to check if it’s valid before letting the player move.
-Player Controller | Updates the player movement, item pickup/dropping, gate unlocking, edge transitions between rooms, and the blue maze paths on frame tick.
-Playfield Renderer | Priority encodes the pixel colors. Things like the player square color matching the room color, the item sprites for the keys and chalice, and the walls and gates.
-Sword Controller | Manages sword pickup, dropping, direction, and dragon defeat
-Dragon Controller | Creates dragon graphics and movement for the dragon, and detects player collisions for game restart
-issp_ctrl | Provides communication between joystick software and FPGA
-Top de1 | Connects all game modules and manages user inputs, signals, and VGA outputs
+### Module Breakdown
 
-</div><br /></b><!--EndFragment-->
-</body>
-</html>
+
+
+
+| Module | Description |
+| :--- | :--- |
+| VGA Sync | Generates `hsync`, `vsync`, `video_on`, `pixel_x`, and `pixel_y` at 25 MHz. |
+| Room Modules | Maps `pixel_x[9:4]` and `pixel_y[8:4]` onto a 40x30 grid. Outputs wall colors and `wall_hit` for collision detection. |
+| Room Router | Instantiates all 14 room modules and uses a MUX to select the appropriate room and collision information. |
+| Collision Check | Uses a bounding box (`bx`, `by`) to generate a `blocked` signal before allowing player movement. |
+| Player Controller | Handles movement, item interactions, gate unlocking, room transitions, and blue maze navigation. |
+| Playfield Renderer | Determines pixel color priority for the player, items, walls, and gates. |
+| Sword Controller | Manages sword pickup, dropping, direction, and dragon defeat. |
+| Dragon Controller | Handles dragon graphics, movement, player collisions, and game restart. |
+| issp_ctrl | Provides communication between the joystick software and FPGA. |
+| Top DE1 | Connects all game modules and manages inputs, signals, and VGA outputs. |
+
 
 ### Joystick Input
 
@@ -74,6 +73,7 @@ Our project demonstrated how digital logic concepts can be used to create a full
 Throughout the project, we deepened our understanding of ECE 287 concepts such as FSMs, registers, counters, and combinational logic while gaining experience in hardware implementation, debugging, and teamwork. We also completed a technical engineering project that we can showcase on our resumes, GitHub, and LinkedIn.
 
 ## Pictures and Videos
+![Picture of the Setup](https://drive.google.com/file/d/1iCXr0BnrG_1x0o8b14Iq1_GTjez4Mpd9/view?usp=sharing)
 
 ## Citations
 
