@@ -82,7 +82,7 @@ Sword Pickup and Movement \
 Dragon Kill \
 [![Dragon Kill](https://i9.ytimg.com/vi/2mE7qgHNPEQ/sd2.jpg?sqp=CJz27dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYRCBXKGUwDw==&rs=AOn4CLB-rjI5DLYHjduJzL8Rov33SDTELg)](https://youtube.com/shorts/2mE7qgHNPEQ) \
 Dragon Death \
-[![Dragon Death](https://i9.ytimg.com/vi/nZH8_6E0_z8/sd2.jpg?sqp=CJz27dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYSCBZKGUwDw==&rs=AOn4CLAM3LuRh5ITB3gYAKpN5nrMO-2J_g)](https://youtube.com/shorts/nZH8_6E0_z8) \
+[![Dragon Death](https://i9.ytimg.com/vi/nZH8_6E0_z8/sd2.jpg?sqp=CJz27dgG-oaymwEoCIAFEOAD8quKqQMcGADwAQH4AbYIgAKAD4oCDAgAEAEYSCBZKGUwDw==&rs=AOn4CLAM3LuRh5ITB3gYAKpN5nrMO-2J_g)](https://youtube.com/shorts/nZH8_6E0_z8) 
 
 ## Citations
 
